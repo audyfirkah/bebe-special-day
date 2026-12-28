@@ -1,8 +1,10 @@
+// main.js
+
 ;(() => {
   const $ = (s, e = document) => e.querySelector(s),
     $$ = (s, e = document) => [...e.querySelectorAll(s)]
   const P = (f, cap = "", cls = "") =>
-    `<figure class="photo ${cls}"><img loading="lazy" src="assets/images/${f}.jpg" data-name="${f}.jpg" alt="${cap || "Photo of " + C.name}">${cap ? `<figcaption>${cap}</figcaption>` : ""}</figure>`
+    `<figure class="photo ${cls}"><img loading="lazy" src="assets/images/${f}.jpeg" data-name="${f}.jpeg" alt="${cap || "Photo of " + C.name}">${cap ? `<figcaption>${cap}</figcaption>` : ""}</figure>`
   const map = (a, f) => a.map(f).join(""),
     H = (t) => `<h2>${t}</h2>`
   const reveal = (label, text, cls = "") =>

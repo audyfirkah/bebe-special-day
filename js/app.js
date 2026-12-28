@@ -1,6 +1,6 @@
 const $ = (s) => document.querySelector(s),
   app = $("#app")
-const img = (n) => `assets/images/${n}.jpg`
+const img = (n) => `assets/images/${n}.jpeg`
 const zoom = (n, t = "") =>
   `<img src="${img(n)}" alt="${t || n}" data-zoom="${t}" tabindex="0">`
 const paper = (t) => `<div class="paper tape">${t}</div>`
