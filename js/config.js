@@ -1,28 +1,31 @@
 // EDIT EVERYTHING HERE. Replace text in [brackets]. Photos go in assets/images/, audio in assets/audio/.
 const C = {
-  name: "[Name]",
-  date: "[Birthday date]",
+  name: "Imelda Kristianne",
+  date: "January 20th, 2027",
   music: { file: "song.mp3", title: "[Song title]", artist: "[Artist]" },
-  welcome: "I made you a small place to wander through. Take your time.",
+  welcome:
+    "A little collection of moments, memories, and words that I hope will make you smile.",
   special:
-    "Today is about you, and I wanted to give you something you can come back to.",
-  intro: "[A few sentences introducing them, in your own words]",
+    "For your special day, I put together a little something that holds all the things I wish I could tell you. I hope it makes you smile, today and every time you return.",
+  intro:
+    "I'm truly grateful that life brought me to a beautiful woman like you. As time goes by and I get to share more days with you, I begin to realise that happiness doesn't always have to come from something extraordinary. Sometimes, it's as simple as",
   details: [
-    "Loves [thing]",
-    "Always says [phrase]",
-    "Favourite place: [place]",
+    "Hearing your voice",
+    "Seeing your smile",
+    "Understanding the little things you say",
+    "And said that I Love U",
   ],
   little: [
-    "The way you [habit]",
-    "How you [another habit]",
-    "Your [small thing]",
-    "When you [moment]",
+    "Your little habit of eating cheese is such a unique and iconic thing about you. A small detail that makes you, well, you",
+    "The way you call me 'bebe' always makes me feel safe, loved, and cared for.",
+    "Your random little stories, even the simplest ones, always make me happy and somehow make every conversation with you feel special.",
+    "Your cute little expressions, the way your face changes when you react to something, are little moments that never fail to make me smile.",
   ],
   thanks: [
-    "Thank you for [something specific].",
-    "I admire how you [quality, with an example].",
-    "You made [time] easier when you [action].",
-    "I like who I am around you because [reason].",
+    "Thank you for being born, and for living your life so beautifully up until this day. I'm grateful that the world gets to have someone like you in it.",
+    "hank you for talking to me that day and keeping me company. I never thought one little conversation would turn into days filled with your messages.",
+    "I hope you find happiness in your own way, achieve the things you dream of, and never lose the little things that make you smile.",
+    "2027 is a long journey, and whatever comes our way, I hope you'll keep walking through it with me.",
   ],
   timeline: [
     ["[Year]", "[Memory title]", "[What happened]"],
@@ -39,10 +42,10 @@ const C = {
     ["[Song two]", "[Artist]", "[Your note]", "https://open.spotify.com/"],
   ],
   captions: [
-    "[Caption one]",
-    "[Caption two]",
-    "[Caption three]",
-    "[Caption four]",
+    "You Make Me Happy",
+    "Stay Smiling",
+    "Always Together",
+    "Better, Together",
   ],
   reasons: [
     ["Rest", "You deserve days where nothing is asked of you."],

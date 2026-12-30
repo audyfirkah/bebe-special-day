@@ -1,6 +1,6 @@
 // EDIT EVERYTHING HERE
 const DATA = {
-  name: "Sayang",
+  name: "Imelda",
   date: "2027-01-15",
   intro:
     "Today the world celebrates the day you arrived, and I get to celebrate how much brighter it has been since.",
