@@ -23,7 +23,7 @@ const C = {
   ],
   thanks: [
     "Thank you for being born, and for living your life so beautifully up until this day. I'm grateful that the world gets to have someone like you in it.",
-    "hank you for talking to me that day and keeping me company. I never thought one little conversation would turn into days filled with your messages.",
+    "Thank you for talking to me that day and keeping me company. I never thought one little conversation would turn into days filled with your messages.",
     "I hope you find happiness in your own way, achieve the things you dream of, and never lose the little things that make you smile.",
     "2027 is a long journey, and whatever comes our way, I hope you'll keep walking through it with me.",
   ],
